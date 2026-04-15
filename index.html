@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Digital Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="card">
+        <div class="profile-content">
+
+            <img class="avatar" src="https://scontent.fhan14-1.fna.fbcdn.net/v/t39.30808-6/402631952_1422573662005846_7843008787009589849_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=53a332&_nc_eui2=AeFNp-kZ18ffEEI8zBFjbJMjJNoAkg7brcsk2gCSDtuty0Iu1NR8bamC_eIDNkeAFnHDuhy5CCxAURyr1x_04rxn&_nc_ohc=Piok2Tk4lhwQ7kNvwEw12UK&_nc_oc=Adp6X7wIbVXelylni2hu0nuNNOu5drdn60e7obMqxBBCYlfxV7kczroNRutl1gokMsU&_nc_zt=23&_nc_ht=scontent.fhan14-1.fna&_nc_gid=YuJkesKe-lFaXTBP10qS-g&_nc_ss=7a3a8&oh=00_Af2xikoQmsxsP2Y5OB3-HYe6YSmNS8XTGVWzO-2z82lf4A&oe=69E58004" alt="avatar">
+
+            <h1>Nguyễn Khánh Linh</h1>
+            <p class="nickname">Homi | Hulk</p>
+            <p>Nhân viên R&D</p>
+
+            <div class="btn-group">
+                <a class="btn facebook" href="https://www.facebook.com/nklbee/" target="_blank">Facebook</a>
+                <a class="btn zalo" href="https://zalo.me/0386894368" target="_blank">Zalo</a>
+                <a class="btn linkedin" href="https://www.linkedin.com/in/nguy%E1%BB%85n-linh-852156225/" target="_blank">LinkedIn</a>
+                <button class="btn gift" onclick="confettiBurst()">🎁 Tặng quà</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MESSAGE -->
+    <div class="message-box">
+        <h2>💬 Gửi lời nhắn</h2>
+
+        <input type="text" id="name" placeholder="Tên của bạn">
+        <textarea id="message" placeholder="Nhập lời nhắn..."></textarea>
+
+        <button onclick="sendMessage()">📩 Gửi</button>
+    </div>
+
+    <!-- GAME -->
+    <div class="game-box">
+        <h2>🎮 Mini Game: Bắt Tim</h2>
+
+        <p class="game-desc">
+            💖 Nhấp vào các trái tim bay lên để ghi điểm!<br>
+            ⏱️ Tim biến mất sau vài giây – hãy thật nhanh tay!
+        </p>
+
+        <p>Điểm: <span id="score">0</span></p>
+        <button onclick="startGame()">▶️ Bắt đầu</button>
+
+        <div id="game-area"></div>
+    </div>
+
+</div>
+
+<canvas id="canvas"></canvas>
+<div id="popup" class="popup">✅ Gửi thành công!</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #CFECF3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+/* card */
+.card, .message-box, .game-box {
+    width: 360px;
+    max-width: 90%;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* profile */
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* avatar */
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4fc3dc;
+    margin-bottom: 10px;
+}
+
+/* text */
+h1 {
+    text-align: center;
+    color: #2b7a8b;
+}
+
+p {
+    text-align: center;
+}
+
+/* nickname */
+.nickname {
+    font-size: 14px;
+    color: #4fc3dc;
+    font-weight: 600;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+/* buttons */
+.btn-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn, button {
+    display: block;
+    margin: 8px auto;
+    width: 80%;
+    max-width: 240px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.facebook { background: #3b5998; }
+.zalo { background: #0084ff; }
+.linkedin { background: #0a66c2; }
+.gift { background: linear-gradient(45deg,#4fc3dc,#00acc1); }
+
+button {
+    background: #4fc3dc;
+}
+
+.btn:hover, button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.btn:active, button:active {
+    transform: scale(0.95);
+}
+
+/* form */
+.message-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.message-box input,
+.message-box textarea {
+    width: 90%;
+    max-width: 300px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cdeaf0;
+    margin-bottom: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.25s;
+}
+
+.message-box input:focus,
+.message-box textarea:focus {
+    border-color: #4fc3dc;
+    box-shadow: 0 0 8px rgba(79,195,220,0.3);
+}
+
+.message-box textarea {
+    height: 130px;
+    resize: none;
+}
+
+/* game */
+.game-desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#game-area {
+    height: 200px;
+    background: #eaf9fc;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    font-size: 24px;
+    cursor: pointer;
+    animation: floatUp 3s linear forwards;
+}
+
+@keyframes floatUp {
+    from { bottom: 0; }
+    to { bottom: 200px; opacity: 0; }
+}
+
+/* popup */
+.popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #4fc3dc;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: 0.4s;
+}
+
+.popup.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* canvas */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
